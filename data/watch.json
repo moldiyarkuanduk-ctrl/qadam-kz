@@ -1,0 +1,769 @@
+[
+  {
+    "title": "Олимпиада SDU SPT",
+    "source_name": "SDU University",
+    "source_url": "https://sdu.edu.kz/ru/spt/",
+    "category": [
+      "olympiad",
+      "stem"
+    ],
+    "age_min": null,
+    "age_max": null,
+    "grades": [
+      11,
+      12
+    ],
+    "city": "Шымкент",
+    "country": "Казахстан",
+    "format": "hybrid",
+    "online_qualifier": true,
+    "final_funding": "unknown",
+    "portfolio_value_summary": "Реши 50 задач на логику и поборись за грант SDU. Очный тур можно пройти в Шымкенте.",
+    "deadline_iso": "2027-02-23T23:59:00+05:00",
+    "event_date_iso": "2027-02-27",
+    "evidence": [
+      "SDU SPT",
+      "23 февраля 2027 года, 23:59",
+      "ученики 11 (12) класса",
+      "в онлайн-формате",
+      "в офлайн-формате",
+      "Шымкент",
+      "27 февраля 2027 года"
+    ]
+  },
+  {
+    "title": "Открываем мир науки 2027",
+    "source_name": "РНПЦ «Дарын» и YRYS",
+    "source_url": "https://ews.yrys.group/?lang=ru",
+    "category": [
+      "stem",
+      "science",
+      "business",
+      "it"
+    ],
+    "age_min": null,
+    "age_max": null,
+    "grades": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "city": null,
+    "country": "Казахстан",
+    "format": "hybrid",
+    "online_qualifier": true,
+    "final_funding": "unfunded",
+    "portfolio_value_summary": "Выбери проект с ракетой, дроном, спутником или стартапом. Заявку подаёт наставник. Место финала уточняется.",
+    "deadline_iso": "2027-01-18",
+    "event_date_iso": "2027-01-20",
+    "evidence": [
+      "Открываем мир науки",
+      "18.01.2027",
+      "6–11 (12) классов",
+      "Онлайн-этап",
+      "20.01.2027",
+      "Финал — 4 дня, очно",
+      "Проезд, проживание и питание оплачивает направляющая сторона"
+    ],
+    "starts_accepting": "2026-12-10"
+  },
+  {
+    "title": "NU International Olympiad 2027",
+    "source_name": "Nazarbayev University",
+    "source_url": "https://nu.edu.kz/news-en/nu-launches-international-olympiad-for-high-school-students/",
+    "category": [
+      "olympiad",
+      "it"
+    ],
+    "age_min": null,
+    "age_max": null,
+    "grades": [
+      10,
+      11,
+      12
+    ],
+    "city": "Астана",
+    "country": "Казахстан",
+    "format": "hybrid",
+    "online_qualifier": true,
+    "final_funding": "unknown",
+    "portfolio_value_summary": "Реши задачи на английском по ИИ или глобальным вызовам. В очный финал пройдут 400 участников. Есть взнос.",
+    "deadline_iso": "2027-02-10",
+    "event_date_iso": null,
+    "evidence": [
+      "NUIO 2027",
+      "10 February 2027",
+      "Grades 10–12",
+      "online round",
+      "campus in Astana"
+    ]
+  },
+  {
+    "title": "Молодой учёный 2027",
+    "source_name": "Евразийский инновационный научно-исследовательский центр",
+    "source_url": "https://eurasia-institute.kz/ru/olympiads/zhas-galym-2027",
+    "category": [
+      "science"
+    ],
+    "age_min": null,
+    "age_max": null,
+    "grades": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "city": null,
+    "country": "Казахстан",
+    "format": "online",
+    "online_qualifier": false,
+    "final_funding": "unknown",
+    "portfolio_value_summary": "Оформи исследование и представь его в Zoom. Участникам выдают сертификат. Взнос за проект — 10 500 ₸.",
+    "deadline_iso": "2027-01-24",
+    "event_date_iso": "2027-01-29",
+    "evidence": [
+      "Молодой учёный",
+      "24 января 2027",
+      "2–11 классов",
+      "Онлайн, Zoom",
+      "29–30 января 2027",
+      "10 500 тенге"
+    ]
+  },
+  {
+    "title": "Предметная олимпиада АТУ",
+    "source_name": "Алматинский технологический университет",
+    "source_url": "https://atu.edu.kz/en/news/registration-for-the-atu-subject-olympiad-opens-on-january-5-2027_1194.html",
+    "category": [
+      "olympiad"
+    ],
+    "age_min": null,
+    "age_max": null,
+    "grades": [
+      11,
+      12
+    ],
+    "city": null,
+    "country": "Казахстан",
+    "format": "online",
+    "online_qualifier": false,
+    "final_funding": "unknown",
+    "portfolio_value_summary": "Выбери пару предметов и пройди два онлайн-тура. За первое место можно получить грант на четыре года.",
+    "deadline_iso": "2027-02-05",
+    "event_date_iso": "2027-02-08",
+    "evidence": [
+      "ATU Subject Olympiad",
+      "February 5, 2027",
+      "Grade 11 (12)",
+      "Online testing",
+      "February 8, 2027",
+      "January 5"
+    ],
+    "starts_accepting": "2027-01-05"
+  },
+  {
+    "title": "Олимпиады Atlantia в Астане",
+    "source_name": "Atlantia Kazakhstan",
+    "source_url": "https://atlantia-olympiads.kz/olympiads",
+    "category": [
+      "olympiad",
+      "stem"
+    ],
+    "age_min": null,
+    "age_max": null,
+    "grades": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "city": "Астана",
+    "country": "Казахстан",
+    "format": "offline",
+    "online_qualifier": false,
+    "final_funding": "unfunded",
+    "portfolio_value_summary": "Реши 20 задач по выбранному предмету за час. Участникам выдают сертификат. Условия записи уточни у организатора.",
+    "deadline_iso": null,
+    "event_date_iso": "2027-02-20",
+    "evidence": [
+      "Олимпиады Atlantia",
+      "20 февраля 2027 — Астана",
+      "3–11(12) классов",
+      "Очно в городах Казахстана",
+      "расходы участники покрывают самостоятельно"
+    ]
+  },
+  {
+    "title": "Atlantia STEM Olympiad",
+    "source_name": "Atlantia Kazakhstan",
+    "source_url": "https://atlantia-olympiads.kz/",
+    "category": [
+      "stem",
+      "olympiad"
+    ],
+    "age_min": null,
+    "age_max": null,
+    "grades": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "city": "Барселона",
+    "country": "Испания",
+    "format": "hybrid",
+    "online_qualifier": true,
+    "final_funding": "unfunded",
+    "portfolio_value_summary": "Пройди отбор по робототехнике в Анталью, затем в Барселону. Нужны призовое место за два года и взнос 15 000 ₸. Поездки платные.",
+    "deadline_iso": "2027-01-11",
+    "event_date_iso": "2027-01-16",
+    "evidence": [
+      "Atlantia STEM Olympiad",
+      "11 января 2027",
+      "1–2 классы",
+      "11–12 классы",
+      "онлайн-отбора",
+      "16–20 января 2027",
+      "Барселона, Испания",
+      "Не входит: авиабилеты",
+      "15 000 ₸"
+    ],
+    "starts_accepting": "2026-12-01"
+  },
+  {
+    "title": "Alem Tech Fest 2027",
+    "source_name": "USTEM Foundation",
+    "source_url": "https://connect.ustem.kz/events/kazakhstan-central-asia-first-championship-2027",
+    "category": [
+      "stem",
+      "it"
+    ],
+    "age_min": 4,
+    "age_max": null,
+    "grades": [],
+    "city": "Астана",
+    "country": "Казахстан",
+    "format": "offline",
+    "online_qualifier": false,
+    "final_funding": "unknown",
+    "portfolio_value_summary": "Представь командный проект по робототехнике, дронам или ИИ. Условия отбора зависят от дивизиона.",
+    "deadline_iso": null,
+    "event_date_iso": "2027-02-18",
+    "evidence": [
+      "Alem Tech Fest 2027",
+      "2027 ж. 18-21 ақпан",
+      "Астана қ.",
+      "4 жастан",
+      "Тіркеу ашық"
+    ]
+  },
+  {
+    "title": "Модель ООН • MIS MUN 2027",
+    "source_name": "Международная школа «Мирас»",
+    "source_url": "https://mismun.miras.kz/ru/",
+    "category": [
+      "diplomacy"
+    ],
+    "age_min": null,
+    "age_max": null,
+    "grades": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "city": "Алматы",
+    "country": "Казахстан",
+    "format": "offline",
+    "online_qualifier": false,
+    "final_funding": "unknown",
+    "portfolio_value_summary": "Защити позицию страны и подготовь резолюцию. От школы нужны 5–7 делегатов. Взнос — 30 000 ₸ с человека.",
+    "deadline_iso": "2027-01-27",
+    "event_date_iso": "2027-02-25",
+    "evidence": [
+      "MIS MUN 2027",
+      "27 января 2027",
+      "9-12 классов",
+      "Алматы, Казахстан",
+      "25–26 февраля, 2027",
+      "23 ноября 2026",
+      "30 000 KZT"
+    ],
+    "starts_accepting": "2026-11-23"
+  },
+  {
+    "title": "Brainiacs Coding Olympiad — III отбор",
+    "source_name": "Brainiacs Olympiad",
+    "source_url": "https://brainiacsolympiad.com/en/olympiads/coding",
+    "category": [
+      "it",
+      "olympiad"
+    ],
+    "age_min": null,
+    "age_max": null,
+    "grades": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "city": "Сепанг",
+    "country": "Малайзия",
+    "format": "hybrid",
+    "online_qualifier": true,
+    "final_funding": "unknown",
+    "portfolio_value_summary": "Реши пять задач за 75 минут и получи сертификат. Младшие пишут на Scratch, старшие — на Python, C++ или JavaScript.",
+    "deadline_iso": "2027-01-14",
+    "event_date_iso": "2027-01-16",
+    "evidence": [
+      "Brainiacs Coding Olympiad",
+      "Grade 3 to Grade 12",
+      "Online III: January 16, 2027",
+      "Registration deadline: January 14, 2027",
+      "Xiamen University Malaysia",
+      "Certificate of Participation",
+      "Sepang, Selangor"
+    ]
+  },
+  {
+    "title": "Diamond Challenge",
+    "source_name": "University of Delaware",
+    "source_url": "https://diamondchallenge.org/competition/",
+    "category": [
+      "business"
+    ],
+    "age_min": 14,
+    "age_max": 18,
+    "grades": [],
+    "city": "Уилмингтон",
+    "country": "США",
+    "format": "hybrid",
+    "online_qualifier": true,
+    "final_funding": "unknown",
+    "portfolio_value_summary": "Собери команду из 2–4 школьников и наставника. Подготовь описание стартапа и видеопрезентацию.",
+    "deadline_iso": "2027-01-14T17:00:00-05:00",
+    "event_date_iso": null,
+    "evidence": [
+      "Diamond Challenge",
+      "2027 Competition Timeline",
+      "January 14 | Submission Deadline (5PM EST)",
+      "high school students aged 14-18",
+      "compete virtually by uploading a pitch deck",
+      "attend in-person to compete"
+    ],
+    "secondary": {
+      "url": "https://limitlessworldsummit.org/",
+      "evidence": [
+        "April 29-30, 2027",
+        "Wilmington, Delaware",
+        "Diamond Challenge Final Round"
+      ]
+    }
+  },
+  {
+    "title": "YFL Global Innovation Challenge",
+    "source_name": "Young Founders Lab",
+    "source_url": "https://www.yflinnovationchallenge.org/",
+    "category": [
+      "business"
+    ],
+    "age_min": null,
+    "age_max": null,
+    "grades": [],
+    "city": null,
+    "country": "Мир",
+    "format": "online",
+    "online_qualifier": true,
+    "final_funding": "unknown",
+    "portfolio_value_summary": "Предложи решение проблемы своего района и оформи его как проект стартапа. Участие индивидуальное и бесплатное.",
+    "deadline_iso": "2027-01-21T23:59:00-05:00",
+    "event_date_iso": null,
+    "evidence": [
+      "YFL Global Innovation Challenge",
+      "For high school students worldwide",
+      "Online",
+      "January 21, 2027 at 11:59 PM ET",
+      "Individual entries only"
+    ],
+    "eligibility_text": "Старшеклассники"
+  },
+  {
+    "title": "International Earth Science Competition",
+    "source_name": "IESC",
+    "source_url": "https://intesc.org/en/index",
+    "category": [
+      "science",
+      "stem"
+    ],
+    "age_min": null,
+    "age_max": null,
+    "grades": [],
+    "city": null,
+    "country": "Мир",
+    "format": "online",
+    "online_qualifier": true,
+    "final_funding": "unknown",
+    "portfolio_value_summary": "Реши задачи по наукам о Земле и разбери научную статью в полуфинале. Взнос за полуфинал — 12 €, есть финансовая помощь.",
+    "deadline_iso": "2027-01-24T23:59:00Z",
+    "event_date_iso": null,
+    "evidence": [
+      "International Earth Science Competition",
+      "For high school and university students worldwide",
+      "24 January 2027, 23:59 UTC+0",
+      "primarily online",
+      "Registration 12 EUR"
+    ],
+    "eligibility_text": "Старшеклассники и студенты"
+  },
+  {
+    "title": "THURJ Science Competition",
+    "source_name": "AlgoEd и THURJ",
+    "source_url": "https://pages.algoed.co/thurj/science-competition",
+    "category": [
+      "stem",
+      "science"
+    ],
+    "age_min": null,
+    "age_max": null,
+    "grades": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "city": null,
+    "country": "Мир",
+    "format": "online",
+    "online_qualifier": true,
+    "final_funding": "unknown",
+    "portfolio_value_summary": "Пройди командный тест и представь научное решение жюри. До 18 января взнос с участника — 45 $, позже — 55 $.",
+    "deadline_iso": "2027-02-18",
+    "event_date_iso": "2027-02-20",
+    "evidence": [
+      "The Harvard Undergraduate Research Journal Science competition 2027",
+      "Middle School (Grades 6-8), High School (Grades 9-12)",
+      "Online test",
+      "Late Deadline Deadline: February 18, 2027",
+      "All registered teams worldwide February 20, 2027",
+      "live on zoom"
+    ]
+  },
+  {
+    "title": "Ташкентская олимпиада по математике TASIMO",
+    "source_name": "TASIMO",
+    "source_url": "https://tasimo.uz/en",
+    "category": [
+      "olympiad",
+      "stem"
+    ],
+    "age_min": null,
+    "age_max": null,
+    "grades": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "city": "Ташкент",
+    "country": "Узбекистан",
+    "format": "hybrid",
+    "online_qualifier": true,
+    "final_funding": "funded",
+    "portfolio_value_summary": "Пройди онлайн-отбор и реши задачи на финале в Ташкенте. Дорогу и проживание покроют, взносы за отбор и финал — 34 $ и 150 $.",
+    "deadline_iso": "2027-03-14T00:00:00+05:00",
+    "event_date_iso": "2027-03-14",
+    "evidence": [
+      "TASIMO-2027",
+      "grades 3 to 11",
+      "March 13, 2027, 24:00",
+      "March 14, 2027 (online)",
+      "International students take part in stage 1",
+      "34 USD"
+    ],
+    "secondary": {
+      "url": "https://tasimo.uz/en/competition/tasimo-2027/charter",
+      "evidence": [
+        "equivalent to USD 150",
+        "accommodation, transport and visa expenses",
+        "covered by funds from Nordic International University",
+        "offline in Tashkent"
+      ]
+    }
+  },
+  {
+    "age_min": null,
+    "age_max": 19,
+    "grades": [],
+    "city": null,
+    "country": "Мир",
+    "format": "online",
+    "online_qualifier": true,
+    "final_funding": "unknown",
+    "event_date_iso": null,
+    "title": "Sony World Photography Awards — Youth",
+    "source_name": "World Photography Organisation",
+    "source_url": "https://www.worldphoto.org/sony-world-photography-awards/youth",
+    "category": [
+      "creative"
+    ],
+    "portfolio_value_summary": "До трёх снимков для международного конкурса. Можно показать авторский взгляд и навыки композиции.",
+    "deadline_iso": "2027-01-05T16:00:00Z",
+    "evidence": [
+      "Sony World Photography Awards",
+      "Youth competition",
+      "Deadline for entries is 5 January 2027 at 16:00 (GMT)",
+      "aged 19 and under",
+      "upload your image"
+    ]
+  },
+  {
+    "age_min": null,
+    "age_max": null,
+    "grades": [],
+    "city": null,
+    "country": "Мир",
+    "format": "online",
+    "online_qualifier": true,
+    "final_funding": "unknown",
+    "event_date_iso": null,
+    "title": "Yale Review of International Studies Essay Prize",
+    "source_name": "YRIS Essay Prize",
+    "source_url": "https://highschoolessaycomp.org/",
+    "eligibility_text": "Старшеклассники",
+    "category": [
+      "diplomacy",
+      "creative"
+    ],
+    "portfolio_value_summary": "Эссе о международных отношениях покажет, как ты работаешь с источниками и защищаешь свою позицию.",
+    "deadline_iso": "2027-01-31T23:59:00-05:00",
+    "evidence": [
+      "Yale Review of International Studies Essay Prize",
+      "Due January 31, 2027, 11:59 PM ET",
+      "High School Students Worldwide",
+      "virtual ceremony"
+    ]
+  },
+  {
+    "age_min": 4,
+    "age_max": 18,
+    "grades": [],
+    "city": null,
+    "country": "Мир",
+    "format": "online",
+    "online_qualifier": true,
+    "final_funding": "unknown",
+    "event_date_iso": null,
+    "title": "World Wildlife Day — конкурс рисунков",
+    "source_name": "UN World Wildlife Day",
+    "source_url": "https://www.wildlifeday.org/en/press-release/young-artists-invited-reimagine-how-people-and-wildlife-share-planet-2027-world",
+    "category": [
+      "creative"
+    ],
+    "portfolio_value_summary": "Создай иллюстрацию о соседстве людей и диких животных для своей подборки экологических работ.",
+    "deadline_iso": "2027-02-07T23:59:00Z",
+    "evidence": [
+      "World Wildlife Day",
+      "7 February 2027 by 11:59 p.m. GMT",
+      "Artists aged 4–18, worldwide",
+      "submitted electronically"
+    ]
+  },
+  {
+    "age_min": 14,
+    "age_max": 18,
+    "grades": [],
+    "city": null,
+    "country": "Мир",
+    "format": "online",
+    "online_qualifier": true,
+    "final_funding": "unknown",
+    "event_date_iso": null,
+    "title": "Ten Years From Now — первый тур",
+    "source_name": "Ten Years From Now",
+    "source_url": "https://www.tenyearsfromnow.org/",
+    "category": [
+      "creative",
+      "diplomacy"
+    ],
+    "portfolio_value_summary": "Напиши эссе о ближайшем десятилетии. Можно обосновать свой прогноз о технологиях, климате или политике.",
+    "deadline_iso": "2027-02-28T23:59:00Z",
+    "evidence": [
+      "Ten years from now",
+      "28 February 2027 , 23:59 UTC",
+      "Worldwide · Ages 14–18",
+      "entry form on this site"
+    ]
+  },
+  {
+    "title": "WIN MUN 2027",
+    "source_name": "WIN MUN / mymun",
+    "source_url": "https://mymun.com/conferences/win-mun-2027",
+    "category": [
+      "diplomacy"
+    ],
+    "age_min": 12,
+    "age_max": 20,
+    "grades": [],
+    "city": null,
+    "country": "Мир",
+    "format": "online",
+    "online_qualifier": false,
+    "final_funding": "unknown",
+    "portfolio_value_summary": "Обсуди международные проблемы на английском и отработай переговоры в роли делегата. Участие бесплатное.",
+    "deadline_iso": "2027-01-24",
+    "event_date_iso": "2027-01-31",
+    "evidence": [
+      "WIN MUN 2027",
+      "Nov 10, 2026 – Jan 24, 2027",
+      "aged 12–20 years",
+      "Online",
+      "Jan 31, 2027",
+      "Free delegate fee"
+    ],
+    "starts_accepting": "2026-11-10"
+  },
+  {
+    "title": "Blue Ocean Student Entrepreneur Competition",
+    "source_name": "Blue Ocean",
+    "source_url": "https://blueoceancompetition.org/compete/",
+    "category": [
+      "business"
+    ],
+    "age_min": null,
+    "age_max": null,
+    "grades": [],
+    "city": null,
+    "country": "Мир",
+    "format": "online",
+    "online_qualifier": true,
+    "final_funding": "unknown",
+    "portfolio_value_summary": "Пройди мини-курс и запиши пятиминутную видеопрезентацию бизнес-идеи. Можно собрать команду до пяти человек.",
+    "deadline_iso": "2027-02-21",
+    "event_date_iso": null,
+    "evidence": [
+      "Blue Ocean Student Entrepreneur Competition",
+      "High school students anywhere in the world",
+      "virtual competition",
+      "Submit your pitch by February 21, 2027",
+      "online Blue Ocean Mini-Course"
+    ],
+    "eligibility_text": "Старшеклассники"
+  },
+  {
+    "title": "International Math Contest — онлайн-тур",
+    "source_name": "RSM Foundation",
+    "source_url": "https://contest.rsmfoundation.org/oly/registration",
+    "category": [
+      "olympiad",
+      "stem"
+    ],
+    "age_min": null,
+    "age_max": null,
+    "grades": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "city": null,
+    "country": "Мир",
+    "format": "online",
+    "online_qualifier": true,
+    "final_funding": "unknown",
+    "portfolio_value_summary": "Сравни свой результат с другими участниками после 75 минут решения задач. Взнос — 25 $. В онлайн-версии наград нет.",
+    "deadline_iso": "2027-01-31",
+    "event_date_iso": "2027-02-07",
+    "evidence": [
+      "International Math Contest",
+      "For students in grades 3–8",
+      "an online version",
+      "Extended Registration December 15",
+      "January 31",
+      "2027",
+      "Kazakhstan",
+      "online are not eligible for IMC awards"
+    ]
+  },
+  {
+    "title": "Brainiacs Robotics Olympiad — IV отбор",
+    "source_name": "Brainiacs Olympiad",
+    "source_url": "https://brainiacsolympiad.com/en/olympiads/robotics",
+    "category": [
+      "stem",
+      "it"
+    ],
+    "age_min": null,
+    "age_max": null,
+    "grades": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "city": "Сепанг",
+    "country": "Малайзия",
+    "format": "hybrid",
+    "online_qualifier": true,
+    "final_funding": "unknown",
+    "portfolio_value_summary": "Сними видео о роботе для сумо или движения по линии. Покажи конструкцию, программу и результаты испытаний.",
+    "deadline_iso": "2027-02-11",
+    "event_date_iso": "2027-02-13",
+    "evidence": [
+      "Brainiacs Robotics Olympiad",
+      "Grade 1 to Grade 12",
+      "Online IV: February 13, 2027",
+      "registration deadline February 11, 2027",
+      "Xiamen University Malaysia",
+      "Sepang, Selangor",
+      "up to 5 minutes"
+    ]
+  }
+]

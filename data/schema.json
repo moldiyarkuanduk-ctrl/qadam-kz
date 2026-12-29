@@ -1,0 +1,192 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "source_name",
+    "source_url",
+    "country",
+    "city",
+    "category",
+    "age_min",
+    "age_max",
+    "grades",
+    "format",
+    "final_funding",
+    "online_qualifier",
+    "deadline_iso",
+    "event_date_iso",
+    "portfolio_value_summary",
+    "discovered_at",
+    "verified_at"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 180,
+      "pattern": "^[^<>\\x00-\\x1f]+$"
+    },
+    "source_name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 180,
+      "pattern": "^[^<>\\x00-\\x1f]+$"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://[^\\s<>\"]+$"
+    },
+    "country": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 180,
+      "pattern": "^[^<>\\x00-\\x1f]+$"
+    },
+    "city": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180,
+          "pattern": "^[^<>\\x00-\\x1f]+$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "category": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "it",
+          "stem",
+          "creative",
+          "olympiad",
+          "business",
+          "science",
+          "diplomacy",
+          "volunteer"
+        ]
+      }
+    },
+    "age_min": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 99
+    },
+    "age_max": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 99
+    },
+    "grades": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 12
+      }
+    },
+    "format": {
+      "enum": [
+        "online",
+        "offline",
+        "hybrid"
+      ]
+    },
+    "final_funding": {
+      "enum": [
+        "funded",
+        "partial",
+        "unfunded",
+        "unknown"
+      ]
+    },
+    "online_qualifier": {
+      "type": "boolean"
+    },
+    "deadline_iso": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "string",
+          "format": "date"
+        },
+        {
+          "type": "string",
+          "format": "date-time"
+        }
+      ]
+    },
+    "event_date_iso": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "string",
+          "format": "date"
+        },
+        {
+          "type": "string",
+          "format": "date-time"
+        }
+      ]
+    },
+    "portfolio_value_summary": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 380,
+      "pattern": "^[^<>\\x00-\\x1f]+$"
+    },
+    "discovered_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "verified_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "eligibility_text": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 180,
+      "pattern": "^[^<>\\x00-\\x1f]+$"
+    },
+    "starts_accepting": {
+      "type": "string",
+      "format": "date"
+    }
+  },
+  "anyOf": [
+    {
+      "properties": {
+        "deadline_iso": {
+          "type": "string"
+        }
+      }
+    },
+    {
+      "properties": {
+        "event_date_iso": {
+          "type": "string"
+        }
+      }
+    }
+  ]
+}

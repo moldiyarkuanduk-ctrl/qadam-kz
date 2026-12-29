@@ -1,0 +1,4 @@
+beautifulsoup4==4.15.0
+requests==2.34.2
+jsonschema[format-nongpl]==4.26.0
+scikit-learn==1.9.1

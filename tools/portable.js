@@ -1,0 +1,10 @@
+import {readFileSync, writeFileSync} from 'node:fs'
+const licenses=readFileSync('dist/THIRD-PARTY-NOTICES.txt','utf8').replaceAll('<','&lt;')
+const html=readFileSync('dist/index.html','utf8').replace('</body>',()=>'<template id="notices">'+licenses+'</template></body>')
+const icon='data:image/svg+xml;base64,'+readFileSync('dist/qadam.svg').toString('base64')
+const js=readFileSync('dist/'+html.match(/src="\.\/([^"]+\.js)"/)[1],'utf8').replaceAll('./qadam.svg',icon)
+const css=readFileSync('dist/'+html.match(/href="\.\/([^"]+\.css)"/)[1],'utf8')
+writeFileSync(process.argv[2]||'Qadam.html',html.replace('./qadam.svg',icon)
+ .replace(/<script type="module"[^>]*><\/script>/,'')
+ .replace(/<link rel="stylesheet"[^>]*>/,()=>'<style>'+css+'</style>')
+ .replace('</body>',()=>'<script type="module">'+js.replace(/<\/script/gi,'<\\/script')+'</script></body>'))
