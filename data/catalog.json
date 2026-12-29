@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T14:44:17.396285+00:00",
+  "updated_at": "2026-12-29T14:54:32.362728+00:00",
   "events": [
     {
       "title": "Ontustik FIRST Qualifier 2027",
@@ -21,7 +21,7 @@
       "event_date_iso": null,
       "portfolio_value_summary": "Покажи командный проект по робототехнике. Общий срок раньше, чем в дивизионах (04.01). Уточни у наставника, принимают ли заявки.",
       "discovered_at": "2026-12-29T14:44:17.396285+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "title": "AtCoder Weekday Contest 0233 Beta",
@@ -43,7 +43,7 @@
       "event_date_iso": "2026-12-30T20:00:00+09:00",
       "portfolio_value_summary": "Сравни свои решения с разборами задач и покажи, как удалось ускорить код.",
       "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "title": "AtCoder Beginner Contest 491",
@@ -65,7 +65,7 @@
       "event_date_iso": "2027-01-02T21:00:00+09:00",
       "portfolio_value_summary": "Реши задачи на алгоритмы и приложи к портфолио свой результат и разбор кода.",
       "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "age_min": null,
@@ -86,7 +86,7 @@
       "portfolio_value_summary": "До трёх снимков для международного конкурса. Можно показать авторский взгляд и навыки композиции.",
       "deadline_iso": "2027-01-05T16:00:00Z",
       "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "title": "AtCoder Heuristic Contest 077",
@@ -108,7 +108,7 @@
       "event_date_iso": "2027-01-09T15:00:00+09:00",
       "portfolio_value_summary": "Сравни несколько алгоритмов для одной задачи и покажи, как менялся результат.",
       "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "title": "AtCoder Beginner Contest 492",
@@ -130,7 +130,7 @@
       "event_date_iso": "2027-01-09T21:00:00+09:00",
       "portfolio_value_summary": "Реши задачи на алгоритмы и приложи к портфолио свой результат и разбор кода.",
       "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "title": "Atlantia STEM Olympiad",
@@ -166,7 +166,7 @@
       "event_date_iso": "2027-01-16",
       "starts_accepting": "2026-12-01",
       "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "title": "Brainiacs Coding Olympiad — III отбор",
@@ -199,28 +199,7 @@
       "deadline_iso": "2027-01-14",
       "event_date_iso": "2027-01-16",
       "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
-    },
-    {
-      "title": "Diamond Challenge",
-      "source_name": "University of Delaware",
-      "source_url": "https://diamondchallenge.org/competition/",
-      "category": [
-        "business"
-      ],
-      "age_min": 14,
-      "age_max": 18,
-      "grades": [],
-      "city": "Уилмингтон",
-      "country": "США",
-      "format": "hybrid",
-      "online_qualifier": true,
-      "final_funding": "unknown",
-      "portfolio_value_summary": "Собери команду из 2–4 школьников и наставника. Подготовь описание стартапа и видеопрезентацию.",
-      "deadline_iso": "2027-01-14T17:00:00-05:00",
-      "event_date_iso": null,
-      "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "title": "Открываем мир науки 2027",
@@ -253,7 +232,7 @@
       "event_date_iso": "2027-01-20",
       "starts_accepting": "2026-12-10",
       "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "title": "YFL Global Innovation Challenge",
@@ -275,39 +254,7 @@
       "event_date_iso": null,
       "eligibility_text": "Старшеклассники",
       "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
-    },
-    {
-      "title": "Молодой учёный 2027",
-      "source_name": "Евразийский инновационный научно-исследовательский центр",
-      "source_url": "https://eurasia-institute.kz/ru/olympiads/zhas-galym-2027",
-      "category": [
-        "science"
-      ],
-      "age_min": null,
-      "age_max": null,
-      "grades": [
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11
-      ],
-      "city": null,
-      "country": "Казахстан",
-      "format": "online",
-      "online_qualifier": false,
-      "final_funding": "unknown",
-      "portfolio_value_summary": "Оформи исследование и представь его в Zoom. Участникам выдают сертификат. Взнос за проект — 10 500 ₸.",
-      "deadline_iso": "2027-01-24",
-      "event_date_iso": "2027-01-29",
-      "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "title": "WIN MUN 2027",
@@ -329,7 +276,7 @@
       "event_date_iso": "2027-01-31",
       "starts_accepting": "2026-11-10",
       "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "title": "International Earth Science Competition",
@@ -352,7 +299,7 @@
       "event_date_iso": null,
       "eligibility_text": "Старшеклассники и студенты",
       "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "title": "Social Media Challenge 2026-27",
@@ -375,7 +322,7 @@
       "event_date_iso": null,
       "portfolio_value_summary": "Выполни задания FIRST в соцсетях и собери публикации команды в портфолио. Указан последний день приёма работ.",
       "discovered_at": "2026-12-29T14:44:17.396285+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "title": "Модель ООН • MIS MUN 2027",
@@ -431,7 +378,7 @@
       "deadline_iso": "2027-01-31",
       "event_date_iso": "2027-02-07",
       "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "age_min": null,
@@ -454,32 +401,7 @@
       "portfolio_value_summary": "Эссе о международных отношениях покажет, как ты работаешь с источниками и защищаешь свою позицию.",
       "deadline_iso": "2027-01-31T23:59:00-05:00",
       "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
-    },
-    {
-      "title": "Предметная олимпиада АТУ",
-      "source_name": "Алматинский технологический университет",
-      "source_url": "https://atu.edu.kz/en/news/registration-for-the-atu-subject-olympiad-opens-on-january-5-2027_1194.html",
-      "category": [
-        "olympiad"
-      ],
-      "age_min": null,
-      "age_max": null,
-      "grades": [
-        11,
-        12
-      ],
-      "city": null,
-      "country": "Казахстан",
-      "format": "online",
-      "online_qualifier": false,
-      "final_funding": "unknown",
-      "portfolio_value_summary": "Выбери пару предметов и пройди два онлайн-тура. За первое место можно получить грант на четыре года.",
-      "deadline_iso": "2027-02-05",
-      "event_date_iso": "2027-02-08",
-      "starts_accepting": "2027-01-05",
-      "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "age_min": 4,
@@ -500,7 +422,7 @@
       "portfolio_value_summary": "Создай иллюстрацию о соседстве людей и диких животных для своей подборки экологических работ.",
       "deadline_iso": "2027-02-07T23:59:00Z",
       "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "title": "NU International Olympiad 2027",
@@ -526,7 +448,7 @@
       "deadline_iso": "2027-02-10",
       "event_date_iso": null,
       "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "title": "Brainiacs Robotics Olympiad — IV отбор",
@@ -561,7 +483,7 @@
       "deadline_iso": "2027-02-11",
       "event_date_iso": "2027-02-13",
       "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "title": "DLMUNC VIII 2027",
@@ -583,7 +505,7 @@
       "final_funding": "unknown",
       "portfolio_value_summary": "Подготовь позицию страны и представь её в комитете Модели ООН. Для делегатов участие бесплатное.",
       "discovered_at": "2026-12-29T14:40:25.030595+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "title": "Alem Tech Fest 2027",
@@ -605,7 +527,7 @@
       "deadline_iso": null,
       "event_date_iso": "2027-02-18",
       "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "title": "THURJ Science Competition",
@@ -635,7 +557,7 @@
       "deadline_iso": "2027-02-18",
       "event_date_iso": "2027-02-20",
       "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "title": "Олимпиады Atlantia в Астане",
@@ -668,7 +590,7 @@
       "deadline_iso": null,
       "event_date_iso": "2027-02-20",
       "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "title": "Blue Ocean Student Entrepreneur Competition",
@@ -690,7 +612,7 @@
       "event_date_iso": null,
       "eligibility_text": "Старшеклассники",
       "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "title": "Олимпиада SDU SPT",
@@ -715,7 +637,7 @@
       "deadline_iso": "2027-02-23T23:59:00+05:00",
       "event_date_iso": "2027-02-27",
       "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "age_min": 14,
@@ -737,7 +659,7 @@
       "portfolio_value_summary": "Напиши эссе о ближайшем десятилетии. Можно обосновать свой прогноз о технологиях, климате или политике.",
       "deadline_iso": "2027-02-28T23:59:00Z",
       "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "title": "Harmony FIRST Off-Season Championship",
@@ -759,7 +681,7 @@
       "event_date_iso": "2027-03-13",
       "portfolio_value_summary": "Покажи командный проект по робототехнике. Уточни возраст и правила своего дивизиона у наставника.",
       "discovered_at": "2026-12-29T14:44:17.396285+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "title": "NET MUN 2027",
@@ -781,7 +703,7 @@
       "final_funding": "unknown",
       "portfolio_value_summary": "Подготовь позицию страны и представь её в комитете Модели ООН. Для делегатов участие бесплатное.",
       "discovered_at": "2026-12-29T14:40:25.030595+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     },
     {
       "title": "Ташкентская олимпиада по математике TASIMO",
@@ -813,7 +735,7 @@
       "deadline_iso": "2027-03-14T00:00:00+05:00",
       "event_date_iso": "2027-03-14",
       "discovered_at": "2026-12-29T14:29:28.411901+00:00",
-      "verified_at": "2026-12-29T14:44:17.396285+00:00"
+      "verified_at": "2026-12-29T14:54:32.362728+00:00"
     }
   ]
 }
